@@ -1,4 +1,4 @@
 interface:
-  display_name: "PPT 绘制与汇报设计"
-  short_description: "从论文与参考模板提炼证据和版式，制作可编辑且可复核的中文汇报 PPT"
-  default_prompt: "使用 $ppt-design-skill，根据我的论文或项目材料和参考模板制作可编辑的汇报 PPT。"
+  display_name: "中文科研与项目汇报 PPT 绘制"
+  short_description: "根据论文内容、参考模板和既定规划制作可编辑的中文科研与项目汇报 PPT"
+  default_prompt: "使用 $ppt-design-skill，根据我上传的论文 PDF/DOCX 制作汇报 PPT，优先沿用参考模板和已确认的规划。"

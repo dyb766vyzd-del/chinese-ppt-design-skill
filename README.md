@@ -6,6 +6,10 @@
 
 ![MES 质检工单汇报案例的八页预览](examples/mes-agent-report/preview.png)
 
+## 四份原始 PPT 模板
+
+[下载模板 0、1、2、3](https://github.com/dyb766vyzd-del/ppt-design-skill/releases/tag/v1.0.0)。Release 提供四份原始 PPTX，下载文件名 `template-0.pptx` 至 `template-3.pptx` 与原始模板编号相同。
+
 ## 使用
 
 将 `SKILL.md`、`agents/`、`prompts/` 和 `references/` 置于个人 Skill 目录下同一个 `ppt-design-skill` 文件夹。上传内容材料和自己的参考 PPT，在支持 Skill 的环境中调用：

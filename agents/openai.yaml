@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT 绘制与汇报设计"
+  short_description: "从论文与参考模板提炼证据和版式，制作可编辑且可复核的中文汇报 PPT"
+  default_prompt: "使用 $ppt-design-skill，根据我的论文或项目材料和参考模板制作可编辑的汇报 PPT。"
